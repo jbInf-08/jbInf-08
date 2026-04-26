@@ -42,3 +42,4 @@ make train-smoke
 - Branch protection and required checks are enabled on stabilized repositories.
 - Security/coverage gates are enforced in CI for flagship projects.
 - Monthly health-trend artifacts are generated to track ongoing CI benchmark/security continuity.
+- Release cadence policy is defined in [RELEASE_CADENCE.md](RELEASE_CADENCE.md).
